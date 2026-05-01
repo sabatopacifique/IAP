@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Currency Details</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="logo.png" class="logo">
+ <nav>
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="converter.html" data-i18n="nav_converter">Converter</a>
+        <a href="details.html" data-i18n="nav_details">Details</a>
+        <a href="history.html" data-i18n="nav_history">History</a>
+        <a href="settings.html" data-i18n="nav_settings">Settings</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <h1>Currency Details</h1>
+
+    <!-- Selected Currency Info -->
+    <div class="card">
+        <h2>USD - US Dollar</h2>
+        <p>Symbol: $</p>
+        <p>Country: United States</p>
+        <p>Current Rate: 1 USD = 1300 RWF</p>
+    </div>
+
+    <!-- Exchange Rate Trend (Chart UI) -->
+    <div class="card">
+        <h2>Exchange Rate Trend</h2>
+        <canvas id="chart" width="400" height="200"></canvas>
+    </div>
+
+    <!-- Comparison -->
+    <div class="card">
+        <h2>Compare with Other Currencies</h2>
+        <ul>
+            <li>EUR: 1 USD = 0.92 EUR</li>
+            <li>GBP: 1 USD = 0.78 GBP</li>
+            <li>KES: 1 USD = 145 KES</li>
+        </ul>
+    </div>
+
+    <!-- Historical Rates -->
+    <div class="card">
+        <h2>Historical Rates</h2>
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>Rate (USD → RWF)</th>
+            </tr>
+            <tr>
+                <td>2026-04-20</td>
+                <td>1295</td>
+            </tr>
+            <tr>
+                <td>2026-04-21</td>
+                <td>1300</td>
+            </tr>
+            <tr>
+                <td>2026-04-22</td>
+                <td>1302</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

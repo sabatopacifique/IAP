@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reports</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="reports">
+<div class="container">
+    <aside class="sidebar">
+        <div class="brand">
+            <img id="clinicLogo" src="logo.png" alt="Clinic Logo">
+            <span id="clinicTitle">HealthCare</span>
+        </div>
+        <div class="clinic-meta">
+            <p id="clinicPhone"></p>
+            <p id="clinicAddress"></p>
+        </div>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="check-in.html">Patients</a></li>
+            <li><a href="MYvisit.html">Appointments</a></li>
+            <li><a href="layout.html">Reports</a></li>
+            <li><a href="settings.html">Settings</a></li>
+            <li><a href="logout.html">Logout</a></li>
+        </ul>
+    </aside>
+    <main class="main">
+        <header class="page-header">
+            <h2>Reports</h2>
+        </header>
+        <section class="cards">
+            <div class="card">
+                <h3>Today's Patients</h3>
+                <p id="reportToday">0</p>
+            </div>
+            <div class="card">
+                <h3>Waiting</h3>
+                <p id="reportWaiting">0</p>
+            </div>
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="reportDone">0</p>
+            </div>
+            <div class="card">
+                <h3>Total Patients</h3>
+                <p id="reportTotal">0</p>
+            </div>
+        </section>
+        <section class="report-list">
+            <h3>Latest Appointments</h3>
+            <ul id="reportList"></ul>
+        </section>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

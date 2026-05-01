@@ -1,0 +1,290 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f7f4;
+    color: #1f2d3d;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: #0b2c6b;
+    color: #ffffff;
+    padding: 28px 20px;
+    box-sizing: border-box;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 4px;
+}
+
+#clinicTitle {
+    font-size: 18px;
+    font-weight: 700;
+    flex: 1;
+}
+
+.clinic-meta {
+    font-size: 12px;
+    color: #cbd4e4;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.clinic-meta p {
+    margin: 2px 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    margin-bottom: 14px;
+}
+
+.sidebar a {
+    color: #c7d7f4;
+    text-decoration: none;
+    display: block;
+    font-size: 17px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    transition: background 0.18s ease, color 0.18s ease;
+}
+
+.sidebar a:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.main {
+    flex: 1;
+    background: #eef4f1;
+    padding: 32px;
+    box-sizing: border-box;
+}
+
+.page-header h2 {
+    margin: 0 0 24px;
+    font-size: 32px;
+    color: #0b2c6b;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.card,
+.form-box,
+.list-panel,
+.report-list {
+    background: #ffffff;
+    border: 1px solid #d4e0dc;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 14px rgba(15, 55, 85, 0.06);
+}
+
+.card h3,
+.list-panel h3,
+.report-list h3 {
+    margin: 0 0 12px;
+    font-size: 16px;
+    color: #3b5e7e;
+}
+
+.card p {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    color: #0b2c6f;
+}
+
+.search-row input,
+#searchBox,
+#visitSearch,
+.form-box input,
+.form-box select,
+#clinicName,
+#phone,
+#address,
+#language,
+#theme,
+#logoInput {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid #c8d5d0;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+#logoInput {
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+.logo-preview {
+    background: #f9fdf9;
+    border: 2px dashed #d4e0dc;
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    min-height: 120px;
+}
+
+.logo-preview img {
+    max-width: 100%;
+    max-height: 100px;
+    object-fit: contain;
+}
+
+.form-box {
+    max-width: 520px;
+}
+
+.form-box h3 {
+    margin-top: 0;
+}
+
+.queue ul,
+.list-panel ul,
+.report-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.queue li,
+.list-panel li,
+.report-list li {
+    background: #f9fdf9;
+    border: 1px solid #e7efea;
+    border-radius: 12px;
+    margin: 10px 0;
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button,
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 90px;
+    padding: 10px 14px;
+    border: none;
+    background: #0b2c6b;
+    color: #ffffff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.18s ease;
+}
+
+button:hover,
+.btn:hover {
+    background: #143f85;
+}
+
+.report-list li {
+    flex-wrap: wrap;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+body.theme-dark,
+body.theme-dark .main {
+    background: #16212b;
+    color: #e8eef3;
+}
+
+body.theme-dark .sidebar {
+    background: #0f1d2f;
+}
+
+body.theme-dark .sidebar a {
+    color: #cbd4e4;
+}
+
+body.theme-dark .card,
+body.theme-dark .form-box,
+body.theme-dark .list-panel,
+body.theme-dark .report-list {
+    background: #1f2d3d;
+    border-color: #2a3b4f;
+}
+
+body.theme-dark input,
+body.theme-dark select {
+    background: #182331;
+    border-color: #3a4c60;
+    color: #e8eef3;
+}
+
+@media (max-width: 920px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: unset;
+    }
+
+    .sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .sidebar li {
+        margin: 0;
+    }
+
+    .main {
+        padding: 20px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    }
+}

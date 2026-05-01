@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Patient Check-in</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <aside class="sidebar">
+        <h2>HealthCare</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="check-in.html">Patients</a></li>
+            <li><a href="MYvisit.html">Appointments</a></li>
+            <li><a href="layout.html">Reports</a></li>
+            <li><a href="settings.html">Settings</a></li>
+            <li><a href="logout.html">Logout</a></li>
+        </ul>
+    </aside>
+    <main class="main">
+        <header class="page-header">
+            <h2>Patient Check-in</h2>
+        </header>
+        <section class="form-panel">
+            <form id="checkinForm" class="form-box">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="text" id="phone" placeholder="Phone Number" required>
+                <select id="gender">
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+                <input type="number" id="age" placeholder="Age" required>
+                <button type="submit" class="btn">Check-in</button>
+            </form>
+        </section>
+        <section class="queue">
+            <h3>Today's Queue</h3>
+            <ul id="queueList"></ul>
+        </section>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

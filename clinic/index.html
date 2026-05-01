@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HealthCare Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+<div class="container">
+    <aside class="sidebar">
+        <div class="brand">
+            <img id="clinicLogo" src="logo.png" alt="Clinic Logo">
+            <span id="clinicTitle">HealthCare</span>
+        </div>
+        <div class="clinic-meta">
+            <p id="clinicPhone"></p>
+            <p id="clinicAddress"></p>
+        </div>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="check-in.html">Patients</a></li>
+            <li><a href="MYvisit.html">Appointments</a></li>
+            <li><a href="layout.html">Reports</a></li>
+            <li><a href="settings.html">Settings</a></li>
+            <li><a href="logout.html">Logout</a></li>
+        </ul>
+    </aside>
+    <main class="main">
+        <header class="page-header">
+            <h2>Dashboard</h2>
+        </header>
+        <section class="cards">
+            <div class="card">
+                <h3>Total Patients</h3>
+                <p id="totalPatients">0</p>
+            </div>
+            <div class="card">
+                <h3>Checked in Today</h3>
+                <p id="todayPatients">0</p>
+            </div>
+            <div class="card">
+                <h3>Waiting</h3>
+                <p id="waitingPatients">0</p>
+            </div>
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="donePatients">0</p>
+            </div>
+        </section>
+        <div class="search-row">
+            <input type="text" id="searchBox" placeholder="Search patient by name, phone, or status...">
+        </div>
+        <section class="list-panel">
+            <h3>Patient List</h3>
+            <ul id="patientList"></ul>
+        </section>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
